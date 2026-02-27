@@ -1,0 +1,54 @@
+================================================================================
+GBV REPORTING & CASE MANAGEMENT SYSTEM - FEATURES & FUNCTIONALITY OVERVIEW
+================================================================================
+
+1. SURVIVOR REPORTING PORTAL (PUBLIC)
+--------------------------------------------------------------------------------
+* Multilingual Reporting: Custom i18n system supporting multiple languages.
+* Anonymous Submission: Option to report incidents without revealing identity.
+* Detailed Evidence Upload: Support for images (.jpg, .png), audio files (.mp3, .wav, .m4a), and documents (.pdf).
+* GPS Location Capture: Ability to capture exact coordinates or provide a text-based location.
+* Incident Categorization: Grouping reports by incident types (Physical Violence, Economic Abuse, etc.).
+* Offline Support: PWA (Progressive Web App) capabilities with Service Workers for offline accessibility.
+* Unique Tracking: Generates a 6-character unique tracking code for every submission.
+
+2. CASE TRACKING SYSTEM (SURVIVOR-FACING)
+--------------------------------------------------------------------------------
+* Secure Status Check: Survivors can check case status using their unique tracking code.
+* Investigation Transparency: View which organization or group is investigating the case.
+* Visual Progress Poll: A dynamic percentage bar showing investigation progress (0-100%).
+* Public Summaries: View up-to-date investigation summaries provided by moderators.
+
+3. ADMIN DASHBOARD (CENTRALIZED MANAGEMENT)
+--------------------------------------------------------------------------------
+* Role-Based Access Control (RBAC):
+    - Super Admin: Full system control, admin registration, and case assignments.
+    - Moderator: Manage assigned cases and update investigation progress.
+* Real-time Analytics:
+    - Summary cards for New, In-Progress, and Closed cases.
+    - Interactive Bar Charts (Incident Types distribution).
+    - Doughnut Charts (Status distribution).
+* Advanced Filtering: Filter reports by status, type, and "My Cases" (for moderators).
+* Assignment Management: Super Admins can assign reports to specific Moderators.
+
+4. CASE MANAGEMENT & INVESTIGATION TOOLS (ADMIN)
+--------------------------------------------------------------------------------
+* Comprehensive Report View: Access to all survivor descriptions, GPS maps, and file attachments.
+* Status Lifecycle Management: Update case status through New -> Assigned -> In Progress -> Closed.
+* Internal Case Notes: Private communication channel for admins to log internal investigation details.
+* Automated Activity Logs: Integration with 'emails.log' to view a history of system-sent notifications.
+* Public Update Tool: Form for moderators to update the investigating organization, summary, and progress percentage visible to survivors.
+
+5. NOTIFICATIONS & INTEGRATIONS
+--------------------------------------------------------------------------------
+* Email Notifications: Automated emails sent to administrators upon new report submission (via PHPMailer).
+* WhatsApp Integration: Ability to send messages/alerts using the Whapi.cloud API.
+* Structured Logging: Centralized 'emails.log' for auditing all automated communications.
+
+6. SECURITY & TECHNICAL ARCHITECTURE
+--------------------------------------------------------------------------------
+* Database Security: Prepared SQL statements to prevent SQL injection.
+* Input Sanitization: Comprehensive sanitization of all user-submitted data.
+* File Upload Security: Extension validation and unique renaming of all uploads.
+* PHP/MySQL Foundation: Robust architecture designed for XAMPP/APACHE environments.
+================================================================================

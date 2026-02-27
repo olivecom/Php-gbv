@@ -1,0 +1,14 @@
+{
+    "name": "alto/php-gbv",
+    "description": "GBV Reporting Platform - Sierra Leone",
+    "type": "project",
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "authors": [
+        {
+            "name": "Alton",
+            "email": "alton@example.com"
+        }
+    ]
+}

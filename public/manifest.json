@@ -1,0 +1,21 @@
+{
+  "name": "GBV Reporting Sierra Leone",
+  "short_name": "GBV Report",
+  "description": "Secure GBV Reporting App",
+  "start_url": "./index.php",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6C63FF",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192.png?text=GBV+App",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512.png?text=GBV+App",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
